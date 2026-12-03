@@ -533,14 +533,14 @@ var territoryData = []*territory{
 	},
 	{
 		id:              "CR",
-		generalDesc:     numberDesc{pattern: &pattern{expr: "[19]\\d{2,3}"}, lengths: []int8{3, 4}},
-		shortCode:       numberDesc{pattern: &pattern{expr: "1(?:0(?:0[0-2]|1[015]|2[0-46-8]|4[08])|1(?:0[015]|1[135-9]|2[125]?|3[2-4]|4[6-9]|55|6[1569]|7[67]|8[07]|9[0-49])|2(?:00|1[235]|2[12]|34)|3(?:11|2[12]|33)|4(?:1[14-6]|21)|5(?:15|20|5[05])|693|7(?:00|1[79]|2[02]|34|67)|818|975)|911"}, example: "112"},
+		generalDesc:     numberDesc{pattern: &pattern{expr: "[149]\\d{2,3}"}, lengths: []int8{3, 4}},
+		shortCode:       numberDesc{pattern: &pattern{expr: "1(?:0(?:0[0-2]|1[015]|2[0-46-8]|4[08])|1(?:0[015]|1[135-9]|2[125]?|3[2-4]|4[6-9]|55|6[1569]|7[67]|8[07]|9[0-49])|2(?:00|1[235]|2[12]|34)|3(?:11|2[12]|33)|4(?:1[14-6]|21)|5(?:[02]0|15|5[05]|99)|6(?:00|93)|7(?:00|1[79]|2[02]|34|67|89)|818)|4(?:004|141)|911"}, example: "112"},
 		tollFree:        numberDesc{pattern: &pattern{expr: "1(?:02|1)2|911"}, example: "112"},
 		standardRate:    numberDesc{lengths: []int8{-1}},
 		premiumRate:     numberDesc{lengths: []int8{-1}},
 		emergency:       numberDesc{pattern: &pattern{expr: "1(?:02|1)2|911"}, example: "112"},
 		carrierSpecific: numberDesc{lengths: []int8{-1}},
-		smsServices:     numberDesc{lengths: []int8{-1}},
+		smsServices:     numberDesc{pattern: &pattern{expr: "4(?:00|14)\\d"}, example: "4000", lengths: []int8{4}},
 	},
 	{
 		id:              "CU",
