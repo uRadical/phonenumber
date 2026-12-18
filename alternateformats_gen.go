@@ -104,9 +104,9 @@ var alternateFormatData = map[int][]*numberFormat{
 	},
 	44: {
 		{pattern: &pattern{expr: "(\\d{3})(\\d{3})(\\d{4})"}, format: "$1 $2 $3", leadingDigits: []*pattern{{expr: "20"}}},
-		{pattern: &pattern{expr: "(\\d{3})(\\d{4})(\\d{3})"}, format: "$1 $2 $3", leadingDigits: []*pattern{{expr: "1(?:1|[2-69]1)|20|[389]|7(?:[1-57-9]|624)"}}},
+		{pattern: &pattern{expr: "(\\d{3})(\\d{4})(\\d{3})"}, format: "$1 $2 $3", leadingDigits: []*pattern{{expr: "1(?:1|[2-69]1)|20|[389]|7(?:[1-57-9]|62[04])"}}},
 		{pattern: &pattern{expr: "(\\d{2})(\\d{4})(\\d{2})(\\d{2})"}, format: "$1 $2 $3 $4", leadingDigits: []*pattern{{expr: "20"}}},
-		{pattern: &pattern{expr: "(\\d{4})(\\d{3})(\\d{3})"}, format: "$1 $2 $3", leadingDigits: []*pattern{{expr: "1(?:[2-69][02-9]|[78])|3|7(?:[1-57-9]|624)"}}},
+		{pattern: &pattern{expr: "(\\d{4})(\\d{3})(\\d{3})"}, format: "$1 $2 $3", leadingDigits: []*pattern{{expr: "1(?:[2-69][02-9]|[78])|3|7(?:[1-57-9]|62[04])"}}},
 		{pattern: &pattern{expr: "(\\d{3})(\\d{3})(\\d{3})"}, format: "$1 $2 $3", leadingDigits: []*pattern{{expr: "8"}}},
 	},
 	995: {

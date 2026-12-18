@@ -18,6 +18,7 @@ jobs:
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
+          check-latest: true
       - name: gofmt
         run: |
           unformatted=$(gofmt -s -l .)
@@ -37,6 +38,7 @@ jobs:
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
+          check-latest: true
       # The export data decoder comes from the golang.org/x/tools version
       # golangci-lint pins, not from the Go toolchain that builds it, so
       # goinstall alone does not help. Go 1.27.3 writes export data V5,
@@ -56,6 +58,7 @@ jobs:
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
+          check-latest: true
       # go-crap reads go list's JSON with its stderr mixed in, so the
       # "go: downloading" lines of a cold module cache break it. Download
       # what the packages and their tests need first.
@@ -71,4 +74,5 @@ jobs:
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
+          check-latest: true
       - run: make fuzz FUZZTIME=30s
